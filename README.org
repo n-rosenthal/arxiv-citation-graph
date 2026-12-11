@@ -58,6 +58,10 @@ Todas as funcionalidades são transparentes a um /script/ orquestrador (=run.sh=
 * Setup
 
 #+begin_src bash
+# 1. descompactar o banco de dados (limite de tamanho do GitHub)
+tar -xJf data/arxiv_continuous.tar.xz -C data
+
+# 2. ambiente virtual, dependências e diretórios
 ./run.sh setup
 #+end_src
 
@@ -113,6 +117,10 @@ Equivalente a =process= → =train= → =evaluate=.
 ./run.sh dashboard   # Streamlit em http://localhost:8501
 ./run.sh api         # FastAPI em http://localhost:8001
 #+end_src
+
+** Outros comandos do =run.sh=
+
+=collect-year=, =densify=, =download-pending=, =cleanup-pdfs=, =enrich-ss= e =notebook= também existem. Rode =./run.sh= sem argumentos para ver a lista completa e leia o próprio =run.sh= para os detalhes de cada um.
 
 * Pipeline de dados
 
