@@ -1,0 +1,29 @@
+# Dependências inferidas dos imports de src/ e cli.py (sem versões fixadas).
+# Depois de um ambiente funcionando, congele com `pip freeze` para reprodutibilidade.
+
+# coleta e extração
+arxiv
+requests
+PyMuPDF            # importado como `fitz`
+
+# banco de dados
+SQLAlchemy
+
+# dados e grafos
+numpy
+pandas
+networkx
+
+# modelos
+scikit-learn
+torch
+torch_geometric
+sentence-transformers
+
+# visualização, dashboard e API
+matplotlib
+altair
+streamlit
+fastapi
+pydantic
+uvicorn

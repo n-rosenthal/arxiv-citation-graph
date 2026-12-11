@@ -1,6 +1,7 @@
 *.pdf
 *.log
 *.txt
+!requirements.txt
 *.pyc
 .venv
 .vscode
